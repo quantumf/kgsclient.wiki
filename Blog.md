@@ -1,3 +1,11 @@
-# 27 March 2016
+# 27 March 2016 - noon
+
+So, in this version, I've sort of gotten the vague idea of react classes and components, but I'm still battling with the event model, not to mention how to handle the M part of MVC. 
+
+The KGS json API is sort of under control, in that there is a 1 second polling loop for updates. Right now we're listening for user updates, and can add the new users to a structure, but to get the grid to listen to those updates seems challenging to say the least. I'm sticking to simple react right now, avoiding Flux, as well as other libraries. The only exception at this stage is the usage of the react datagrid.
+
+We've also got to break apart kgs.html into distinct js files at some imminent stage.
+
+# 27 March 2016 - noon
 
 This is an exercise in learning reactjs by tinkering with the KGS json api. My ambitions are limited, but if you find something useful here, that's great.
