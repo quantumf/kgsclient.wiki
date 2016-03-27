@@ -1,4 +1,4 @@
-# 27 March 2016 - noon
+# 27 March 2016 - update 1
 
 So, in this version, I've sort of gotten the vague idea of react classes and components, but I'm still battling with the event model, not to mention how to handle the M part of MVC. 
 
@@ -6,6 +6,6 @@ The KGS json API is sort of under control, in that there is a 1 second polling l
 
 We've also got to break apart kgs.html into distinct js files at some imminent stage.
 
-# 27 March 2016 - noon
+# 27 March 2016 - initial release
 
 This is an exercise in learning reactjs by tinkering with the KGS json api. My ambitions are limited, but if you find something useful here, that's great.
