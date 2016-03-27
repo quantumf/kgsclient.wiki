@@ -1,3 +1,9 @@
+# 27 March 2016 - update 2
+
+Made some progress. Dropped the grid for the time being because it was causing react conflict. There is no CDN deployment as far as I can tell, so until we move to npm, we're stuck wi the rising still.
+
+Apart from that, using props rather than state, and figuring out how to re-render, seems to have done the trick.
+
 # 27 March 2016 - update 1
 
 So, in this version, I've sort of gotten the vague idea of react classes and components, but I'm still battling with the event model, not to mention how to handle the M part of MVC. 
