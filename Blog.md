@@ -1,3 +1,9 @@
+# 29 March 2016 
+
+Still trying to get my head around the react update model. The idea that the parent app has to re-render the child component (passing in the updated data) when the parent is aware of changes seems bizarre to me.
+
+It's been suggested that instead of doing a GET every second, I do a new GET every time a GET succeeds. That seems a better pattern, and seems to be what I recall being wms' advice anyways.
+
 # 27 March 2016 - update 2
 
 Made some progress. Dropped the grid for the time being because it was causing react conflict. There is no CDN deployment as far as I can tell, so until we move to npm, we're stuck wi the rising still.
